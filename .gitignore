@@ -137,3 +137,9 @@ dmypy.json
 
 # Data 
 data/
+
+# models
+models/
+
+# example_files
+example_files/
