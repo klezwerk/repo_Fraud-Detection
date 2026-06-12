@@ -6,5 +6,5 @@ This project utilizes datasets or concepts inspired by the following machine lea
 * **Objective:** Use billing history and client metadata to predict and recognize clients involved in fraudulent utility manipulation.
 
 We used LightGBM as baseline-model and XGBoost as main ML-model.
-Have a look at the presentation to get some insights about the process: 
+Have a look at the presentation to get some insights about the project: 
 [Presentation Fraud Detection](</Presentation_FRAUD DETECTION IN ELECTRICITY AND GAS CONSUMPTION.pdf>)
